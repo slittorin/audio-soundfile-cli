@@ -53,7 +53,7 @@ git init
 git add .
 git commit -m "Initial commit"
 gh auth login
-gh repo create audio-loop-cli --source=. --private --push
+gh repo create audio-soundfile-cli --source=. --private --push
 ```
 
 ### Setup PowerShell
