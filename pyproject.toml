@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.22"]
+build-backend = "hatchling.build"
+
+[project]
+name = "audio-soundfile-cli"
+version = "0.1.0"
+description = "CLI utilities for working with audio soundfiles."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Your Name", email = "you@example.com" }
+]
+dependencies = [
+  "typer>=0.12",
+  "sf2utils>=0.9",
+]
+
+[project.scripts]
+audio-soundfile-cli = "audio_soundfile_cli.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/audio_soundfile_cli"]
+
+[tool.hatch.build]
+include = ["README.md"]

@@ -1,0 +1,13 @@
+# Python virtual environment
+/.venv/
+
+# Python build / cache artifacts
+/audio_soundfile_cli.spec
+/build/
+/dist/
+/src/audio_soundfile_cli.egg-info/
+/src/audio_soundfile_cli/__pycache__/
+
+# Output and generated files
+/audio/
+/audio-soundfile-cli.txt
